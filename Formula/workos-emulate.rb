@@ -6,28 +6,28 @@
 class WorkosEmulate < Formula
   desc "Local WorkOS API emulator for tests and development"
   homepage "https://github.com/workos/emulate"
-  version "0.21.0"
+  version "0.22.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/workos/emulate/releases/download/v0.21.0/workos-emulate-darwin-arm64"
-      sha256 "9614cadab8545af62ec54956a491ab8a3365f73437441865d8f4d8d61dff2d87"
+      url "https://github.com/workos/emulate/releases/download/v0.22.0/workos-emulate-darwin-arm64"
+      sha256 "d0977c1d1a742daa17564f4ca1627bf98db0df7e08eb0ce0266a8b2dba0d47e3"
     end
     on_intel do
-      url "https://github.com/workos/emulate/releases/download/v0.21.0/workos-emulate-darwin-x64"
-      sha256 "cac6c3370694df6b77b1c0829d39307266f1c774a651e5c4c7918c91dc17864e"
+      url "https://github.com/workos/emulate/releases/download/v0.22.0/workos-emulate-darwin-x64"
+      sha256 "49193156ec4bf8555fea1c61c52eef4e092fe9bb43411716668180189f8c6d5d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/workos/emulate/releases/download/v0.21.0/workos-emulate-linux-arm64"
-      sha256 "aeeec5e6b375158347c700749ec948287eff4275cd83a1acd7953db6c28bb953"
+      url "https://github.com/workos/emulate/releases/download/v0.22.0/workos-emulate-linux-arm64"
+      sha256 "bca76f1e1c293f8fb922e11c912465d66f01ddd8b9c4db8870d40d6fa5a21d2c"
     end
     on_intel do
-      url "https://github.com/workos/emulate/releases/download/v0.21.0/workos-emulate-linux-x64"
-      sha256 "b30ada70855bd1fba843b5d8bf1806140a3a27ca83ff0ab388a77e8aa6abc2ba"
+      url "https://github.com/workos/emulate/releases/download/v0.22.0/workos-emulate-linux-x64"
+      sha256 "25d9d675c07c9c6b61e77eb7aee8679eadb8317834a152050d0f0b55bb5ae24b"
     end
   end
 
